@@ -1,5 +1,9 @@
 # 搓衣板的游戏通关日志
 
+2026年11月24日 通关鲁特里一家死了  评价：游戏其实挺不错的，但狂热只玩到一半便去看提示了，等于说没好好玩。
+
+![image](https://github.com/cyb146/game_history/blob/main/image/141luteli-20261124.PNG)
+
 2026年10月17日 通关龙胤立志传  评价：烂游戏，烂剧情。
 
 ![image](https://github.com/cyb146/game_history/blob/main/image/140longyinlizhizhuan-20261017.PNG)
