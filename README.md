@@ -1,5 +1,9 @@
 # 搓衣板的游戏通关日志
 
+2026年12月5日 全成就丸子与银河龙  评价：剧本乱七八糟的...及格吧，CG还是挺多的。唉，如今又要2027年了，虽然好不容易振作起来了一点，可我仍然...择机而动吧，只要不停下，一定都有办法的，
+
+![image](https://github.com/cyb146/game_history/blob/main/image/142yinhelong-20261205.PNG)
+
 2026年11月24日 通关鲁特里一家死了  评价：游戏其实挺不错的，但狂热只玩到一半便去看提示了，等于说没好好玩。
 
 ![image](https://github.com/cyb146/game_history/blob/main/image/141luteli-20261124.PNG)
